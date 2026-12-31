@@ -1,0 +1,6 @@
+{
+  "name": "ExamDesk",
+  "description": "Dedicated exam question answering workbench supporting multiple-choice, written, mathematical, and image questions in English and Persian, prioritizing uploaded study notes with verified web search fallback and downloadable answer cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
